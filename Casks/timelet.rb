@@ -1,6 +1,6 @@
 cask "timelet" do
-  version "1.1.0"
-  sha256 "37ac5d363f79eca29d4b9e6d03879b6e7705e2c9d531095210303e5921b3b979"
+  version "1.1.1"
+  sha256 "be7b9c3dd1aa6642c78c9760fe2d01b2adaa294a556264a9f73bbdefb0e4f55e"
 
   url "https://github.com/arhunsaday/timelet/releases/download/v#{version}/Timelet-#{version}.dmg"
   name "Timelet"
