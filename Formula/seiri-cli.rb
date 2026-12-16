@@ -1,8 +1,8 @@
 class SeiriCli < Formula
-  desc "Capture to Seiri from the terminal (bd) and its local MCP server"
+  desc "Capture to Seiri from the terminal (seiri) and its local MCP server"
   homepage "https://seiri.cc"
-  url "https://github.com/arhunsaday/seiri-releases/releases/download/v0.1.0/seiri-cli-0.1.0.tar.gz"
-  sha256 "cde2b8fef20a54ede5005d3d2e004b80dd27fca17ad68bc3721b05a66a882422"
+  url "https://github.com/arhunsaday/seiri-releases/releases/download/v0.2.0/seiri-cli-0.2.0.tar.gz"
+  sha256 "0a10784ab86337a588c490cdd0dcac8f411c556ca288db9cd60fdab518219afe"
 
   livecheck do
     url :url
@@ -14,9 +14,9 @@ class SeiriCli < Formula
   def install
     libexec.install "cli", "mcp"
     node = Formula["node"].opt_bin/"node"
-    (bin/"bd").write <<~SH
+    (bin/"seiri").write <<~SH
       #!/bin/bash
-      exec "#{node}" "#{libexec}/cli/bd.mjs" "$@"
+      exec "#{node}" "#{libexec}/cli/seiri.mjs" "$@"
     SH
     (bin/"seiri-mcp").write <<~SH
       #!/bin/bash
@@ -27,14 +27,14 @@ class SeiriCli < Formula
   def caveats
     <<~EOS
       Sign in once with:
-        bd login
+        seiri login
       The local MCP server reads a personal token from SEIRI_TOKEN.
       The remote MCP server needs no install: https://mcp.seiri.cc/mcp
     EOS
   end
 
   test do
-    assert_match "0.1.0", shell_output("#{bin}/bd --version")
-    assert_match "Seiri", shell_output("#{bin}/bd --help")
+    assert_match(/\d+\.\d+\.\d+/, shell_output("#{bin}/seiri --version"))
+    assert_match "Seiri", shell_output("#{bin}/seiri --help")
   end
 end

@@ -1,9 +1,9 @@
 cask "seiri" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.0"
-  sha256 arm:   "8d272fbee7003ef8b6b66b5c1c6a1f0bda8d1dbaf8a371869031ba0d10c07654",
-         intel: "8f40a9793dc7122a47aa078610695f3fe871cd3e3b87117259f772a1321fbabd"
+  version "0.2.0"
+  sha256 arm:   "10f0f51416086da286a700985ce175fb5880b1a54cc4458552442140c78e5806",
+         intel: "0e89871f1dd591084f971ed86519d6360a4ef473edf4d4929b7654df82a3a0f0"
 
   url "https://github.com/arhunsaday/seiri-releases/releases/download/v#{version}/Seiri-#{version}-#{arch}.dmg"
   name "Seiri"
