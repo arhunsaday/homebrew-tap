@@ -1,8 +1,8 @@
 class PreflightCli < Formula
   desc "Inspect, scope, share and verify AI coding setups (CLI and terminal UI)"
   homepage "https://preflight.arhun.fr"
-  url "https://github.com/arhunsaday/preflight/releases/download/v0.2.1/arhunsaday-preflight-0.2.1.tgz"
-  sha256 "6df2fefaebd09cd4d7a2c3d906d8cd3b28ec054eaa06fbf782e2163b6b3968eb"
+  url "https://github.com/arhunsaday/preflight/releases/download/v0.3.0/arhunsaday-preflight-0.3.0.tgz"
+  sha256 "7ef72fee4219aae8a71bb809fc0369f8e1925ad61cb171a316f218d61fc15825"
   license "MIT"
 
   livecheck do
