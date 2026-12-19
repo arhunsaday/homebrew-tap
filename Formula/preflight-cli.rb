@@ -1,14 +1,13 @@
 class PreflightCli < Formula
   desc "Inspect, scope, share and verify AI coding setups (CLI and terminal UI)"
   homepage "https://preflight.arhun.fr"
-  url "https://github.com/arhunsaday/preflight/releases/download/v0.1.0-beta.1/arhunsaday-preflight-0.1.0-beta.1.tgz"
-  sha256 "2257a6527ffcc59bba94d3bfbda5d11fd5e9a123ac644c837c39e3b7506ef0a9"
+  url "https://github.com/arhunsaday/preflight/releases/download/v0.2.0/arhunsaday-preflight-0.2.0.tgz"
+  sha256 "61a3abe7b8104870e7ca23133019e396d068bc9d1b7e25e9af84491f7fbad40e"
   license "MIT"
 
-  # Pre-releases only so far: switch to `strategy :github_latest` at the first stable release.
   livecheck do
-    url "https://github.com/arhunsaday/preflight.git"
-    regex(/^v?(\d+(?:\.\d+)+(?:-[\w.]+)?)$/i)
+    url :url
+    strategy :github_latest
   end
 
   depends_on "node"

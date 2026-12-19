@@ -1,19 +1,18 @@
 cask "preflight-app" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.0-beta.1"
-  sha256 arm:   "3c92a25b166feb1e7312e01789d04b2151b09f04086256f5a8c01cb0feb1994f",
-         intel: "adc8f027985020442aa610115bcb5883da032fc764b6871467fb5c8594ec1835"
+  version "0.2.0"
+  sha256 arm:   "e298a016081511af1d6da4b22ce831ef1c1ffa97497a4f68540efa226ad515db",
+         intel: "1f7fd20ea4eebec00fcce3a48d3e993b6b5f736350258d4b4e62d5341307ad4e"
 
   url "https://github.com/arhunsaday/preflight/releases/download/v#{version}/Preflight-#{version}-mac-#{arch}.dmg"
   name "Preflight"
   desc "Visibility and control for AI coding setups"
   homepage "https://preflight.arhun.fr/"
 
-  # Pre-releases only so far: switch to `strategy :github_latest` at the first stable release.
   livecheck do
-    url "https://github.com/arhunsaday/preflight.git"
-    regex(/^v?(\d+(?:\.\d+)+(?:-[\w.]+)?)$/i)
+    url :url
+    strategy :github_latest
   end
 
   auto_updates true
