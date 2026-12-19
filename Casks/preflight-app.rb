@@ -1,9 +1,9 @@
 cask "preflight-app" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.3.0"
-  sha256 arm:   "082be4362ed4946b90fc29f86e37a15d8cdc761435fe15e847af8ec739f6f8e5",
-         intel: "0d7db01b976e46a72221bb17127969d7534eb293afbc1c7d1bf26e9003064b27"
+  version "0.3.1"
+  sha256 arm:   "beb6b780f4c8becc9bc476d814ec21fe63eeec01cec9b272f037a369156f6268",
+         intel: "c7908365a1a623821c96d2c841bf42f72ec8aa42e2df9a71d2157399058494d7"
 
   url "https://github.com/arhunsaday/preflight/releases/download/v#{version}/Preflight-#{version}-mac-#{arch}.dmg"
   name "Preflight"
