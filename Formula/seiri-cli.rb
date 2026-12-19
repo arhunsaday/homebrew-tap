@@ -1,8 +1,8 @@
 class SeiriCli < Formula
   desc "Capture to Seiri from the terminal (seiri) and its local MCP server"
   homepage "https://seiri.cc"
-  url "https://github.com/arhunsaday/seiri-releases/releases/download/v0.2.0/seiri-cli-0.2.0.tar.gz"
-  sha256 "0a10784ab86337a588c490cdd0dcac8f411c556ca288db9cd60fdab518219afe"
+  url "https://github.com/arhunsaday/seiri-releases/releases/download/v0.3.0/seiri-cli-0.3.0.tar.gz"
+  sha256 "062012476cfce6166df3379e576b74c6fb3e6437b7b19a4dba1fc1f119abc168"
 
   livecheck do
     url :url
