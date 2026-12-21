@@ -1,6 +1,6 @@
 cask "cloud-cost-map" do
-  version "1.1.0"
-  sha256 "6c13fe9b56e0727bb1062c89c6fc8faac8b8b2bef18834ab093cd7a62699d9a0"
+  version "1.1.1"
+  sha256 "3d83431b8eebe6a650c8eec6ddaf4c25b5bfe17dd87d99dbfb8ebaba51b5f6df"
 
   url "https://github.com/arhunsaday/cloud-cost-map/releases/download/v#{version}/Cloud-Cost-Map-#{version}.dmg"
   name "Cloud Cost Map"
